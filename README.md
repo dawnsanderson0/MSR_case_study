@@ -12,3 +12,5 @@ The repository will contain:
 - Simulation procedures used in the reliability study
 - Scripts used to generate all figures and tables in the manuscript
 - Generated datasets used for reproducibility
+
+Repository contents will be finalized prior to publication.
